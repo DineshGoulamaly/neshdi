@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dinesh Goulamaly | Entrepreneur & Consultant</title>
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+    color:#333;
+}
+header{
+    background:#111;
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+header h1{
+    margin:0;
+    font-size:40px;
+}
+header p{
+    font-size:18px;
+    opacity:0.8;
+}
+section{
+    padding:50px 20px;
+    max-width:1000px;
+    margin:auto;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-5px);
+}
+.contact{
+    background:#111;
+    color:white;
+    text-align:center;
+}
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    background:#007BFF;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    background:#000;
+    color:white;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Dinesh Goulamaly</h1>
+    <p>Entrepreneur & Consultant</p>
+</header>
+
+<section>
+    <h2>À propos de moi</h2>
+    <p>
+        Je suis entrepreneur et consultant spécialisé en marketing, gestion comptabilité,
+        animation 3D, design, dessin et psychologie.
+        J’accompagne les entreprises et particuliers dans le développement stratégique,
+        créatif et professionnel.
+    </p>
+</section>
+
+<section>
+    <h2>Mes Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Marketing</h3>
+            <p>Stratégies marketing modernes pour développer votre activité.</p>
+        </div>
+        <div class="card">
+            <h3>Gestion & Comptabilité</h3>
+            <p>Organisation financière et gestion professionnelle.</p>
+        </div>
+        <div class="card">
+            <h3>Animation 3D</h3>
+            <p>Création de contenus 3D professionnels et attractifs.</p>
+        </div>
+        <div class="card">
+            <h3>Design & Dessin</h3>
+            <p>Création graphique, logos et illustrations personnalisées.</p>
+        </div>
+        <div class="card">
+            <h3>Psychologie</h3>
+            <p>Conseil et accompagnement stratégique basé sur la psychologie.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <p>Email : dineshgoulamaly@gmail.com</p>
+    <p>Téléphone : 0333377819 | 0346884683 | 0379201360</p>
+    <a href="mailto:dineshgoulamaly@gmail.com" class="btn">Me Contacter</a>
+</section>
+
+<footer>
+    © 2026 Dinesh Goulamaly - Tous droits réservés
+</footer>
+
+</body>
+</html>
